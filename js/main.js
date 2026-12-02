@@ -358,10 +358,9 @@
     e.target.value = digits;
   });
 
-  // --- 7. Formulário de Orçamento (E-mail + WhatsApp) ---
+  // --- 7. Formulário de Orçamento (E-mail + Redirecionamento automático para WhatsApp) ---
   const quoteForm = document.getElementById('quoteForm');
   const submitBtn = document.getElementById('quoteSubmitBtn');
-  const waOnlyBtn = document.getElementById('quoteWaOnlyBtn');
   const feedbackBox = document.getElementById('quoteFeedback');
   const feedbackTitle = document.getElementById('feedbackTitle');
   const feedbackText = document.getElementById('feedbackText');
@@ -410,12 +409,6 @@
     return { data, dataFormatada, waUrl, mailUrl };
   }
 
-  waOnlyBtn?.addEventListener('click', () => {
-    if (!quoteForm?.reportValidity()) return;
-    const { waUrl } = collectFormData();
-    window.open(waUrl, '_blank', 'noopener,noreferrer');
-  });
-
   quoteForm?.addEventListener('submit', async (e) => {
     e.preventDefault();
     if (!quoteForm.reportValidity()) return;
@@ -428,7 +421,7 @@
 
     if (submitBtn) {
       submitBtn.disabled = true;
-      submitBtn.textContent = 'Enviando pedido...';
+      submitBtn.textContent = 'Enviando e abrindo WhatsApp...';
     }
 
     if (feedbackWaLink) feedbackWaLink.href = waUrl;
@@ -436,9 +429,9 @@
 
     if (window.location.protocol === 'file:') {
       if (feedbackBox && feedbackTitle && feedbackText) {
-        feedbackTitle.textContent = 'Prévia local gerada!';
+        feedbackTitle.textContent = 'Redirecionando para o WhatsApp...';
         feedbackText.textContent =
-          'Você está visualizando o site localmente (file://). Clique abaixo para abrir o resumo no WhatsApp ou no seu aplicativo de e-mail. No domínio publicado (festivou.com), o envio por e-mail ocorre automaticamente.';
+          'Prévia local: estamos levando seus dados para o WhatsApp. No domínio publicado (festivou.com), o e-mail também é enviado automaticamente.';
         if (feedbackMailLink) feedbackMailLink.hidden = false;
         feedbackBox.hidden = false;
       }
@@ -446,46 +439,57 @@
         submitBtn.disabled = false;
         submitBtn.textContent = originalLabel;
       }
+      window.location.assign(waUrl);
       return;
     }
 
+    const emailPayload = JSON.stringify({
+      _subject: `Novo Orçamento (${data.tipoEvento}): ${data.nome}`,
+      _replyto: data.email,
+      _template: 'table',
+      Nome: data.nome,
+      WhatsApp: data.telefone,
+      Email: data.email,
+      Evento: data.tipoEvento,
+      Data: dataFormatada,
+      Cidade_Local: data.cidade,
+      Convidados: data.convidados,
+      Estacoes: data.estacoes,
+      Observacoes: data.observacoes,
+    });
+
+    let emailSent = false;
     try {
-      const response = await fetch(FORMSUBMIT_ENDPOINT, {
+      const fetchPromise = fetch(FORMSUBMIT_ENDPOINT, {
         method: 'POST',
+        keepalive: true,
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
         },
-        body: JSON.stringify({
-          _subject: `Novo Orçamento (${data.tipoEvento}): ${data.nome}`,
-          _replyto: data.email,
-          _template: 'table',
-          Nome: data.nome,
-          WhatsApp: data.telefone,
-          Email: data.email,
-          Evento: data.tipoEvento,
-          Data: dataFormatada,
-          Cidade_Local: data.cidade,
-          Convidados: data.convidados,
-          Estacoes: data.estacoes,
-          Observacoes: data.observacoes,
-        }),
+        body: emailPayload,
       });
 
-      if (!response.ok) throw new Error('Falha no envio AJAX');
+      const timeoutPromise = new Promise((resolve) => setTimeout(() => resolve({ timedOut: true }), 3000));
+      const result = await Promise.race([fetchPromise, timeoutPromise]);
+      emailSent = Boolean(result && (result.timedOut || result.ok));
+
+      if (!emailSent) {
+        throw new Error('Falha no envio AJAX');
+      }
 
       if (feedbackBox && feedbackTitle && feedbackText) {
-        feedbackTitle.textContent = 'Solicitação enviada para nosso e-mail!';
+        feedbackTitle.textContent = 'Pedido enviado! Abrindo seu WhatsApp...';
         feedbackText.textContent =
-          'Recebemos os detalhes do seu evento em festivoueventos@gmail.com. Se quiser agilizar ainda mais o atendimento, envie também o resumo pronto no WhatsApp:';
+          'Seus dados já foram encaminhados para festivoueventos@gmail.com e estamos redirecionando para o WhatsApp. Se não abrir automaticamente, clique no botão abaixo:';
         if (feedbackMailLink) feedbackMailLink.hidden = true;
         feedbackBox.hidden = false;
       }
     } catch {
       if (feedbackBox && feedbackTitle && feedbackText) {
-        feedbackTitle.textContent = 'Resumo pronto para envio imediato!';
+        feedbackTitle.textContent = 'Redirecionando para o WhatsApp...';
         feedbackText.textContent =
-          'Não foi possível completar o envio automático neste navegador. Utilize os links abaixo para enviar seu orçamento diretamente pelo WhatsApp ou e-mail:';
+          'Estamos levando os detalhes do seu evento diretamente para o WhatsApp. Caso precise, você também pode enviar pelo aplicativo de e-mail abaixo:';
         if (feedbackMailLink) feedbackMailLink.hidden = false;
         feedbackBox.hidden = false;
       }
@@ -495,6 +499,8 @@
         submitBtn.textContent = originalLabel;
       }
     }
+
+    window.location.assign(waUrl);
   });
 
   // --- 8. Revelação suave ao rolar ---

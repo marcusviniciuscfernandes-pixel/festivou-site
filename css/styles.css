@@ -9,6 +9,8 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
@@ -21,6 +23,24 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea,
+optgroup,
+option {
+  font-family: inherit;
+}
+
+input[type="date"]::-webkit-datetime-edit,
+input[type="date"]::-webkit-datetime-edit-fields-wrapper,
+input[type="date"]::-webkit-datetime-edit-text,
+input[type="date"]::-webkit-datetime-edit-day-field,
+input[type="date"]::-webkit-datetime-edit-month-field,
+input[type="date"]::-webkit-datetime-edit-year-field {
+  font-family: var(--font-sans);
 }
 
 img {
@@ -57,6 +77,7 @@ a {
 h1, h2, .station-stage-title {
   font-family: var(--font-display);
   font-weight: 500;
+  font-synthesis: none;
   letter-spacing: -0.025em;
   margin: 0;
 }
@@ -292,9 +313,10 @@ h3 {
 }
 
 .mobile-drawer-links a {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: var(--text-heading);
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-weight: 500;
+  font-size: var(--text-body);
   text-decoration: none;
   color: var(--text-on-dark);
 }

@@ -1,0 +1,42 @@
+/* ==========================================================================
+   Festivou Eventos - Design Tokens (festivou.com)
+   2 famílias tipográficas + 3 passos de escala no corpo
+   ========================================================================== */
+
+:root {
+  /* Superfícies */
+  --bg-page: #FFFFFF;
+  --bg-stone: #F4EFE8;
+  --bg-form: #F6F3EE;
+  --bg-dark: #14110F;
+  --bg-dark-elevated: #1E1916;
+
+  /* Texto */
+  --text-primary: #14110F;
+  --text-muted: #574C43;
+  --text-on-dark: #F7F4EF;
+  --text-on-dark-muted: #C7BDB2;
+
+  /* Divisórias */
+  --line-light: rgba(20, 17, 15, 0.13);
+  --line-dark: rgba(247, 244, 239, 0.14);
+
+  /* Acento único */
+  --accent: #EF5714;
+  --accent-hover: #D4480B;
+
+  /* Tipografia (máx. 2 famílias) */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+
+  /* Escala (Hero + 3 passos no corpo) */
+  --text-hero: clamp(3.25rem, 6.2vw, 5.5rem);
+  --text-heading: clamp(2.15rem, 3.6vw, 3.1rem);
+  --text-body: 1.0625rem;
+  --text-sm: 0.875rem;
+
+  /* Layout */
+  --container-max: 1220px;
+  --space-section: clamp(4.5rem, 8vw, 7rem);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

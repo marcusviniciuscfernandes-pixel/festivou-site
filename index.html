@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Festivou Eventos | Carrinhos Gourmet em Divinópolis e Região</title>
+  <meta name="description" content="Carrinhos gourmet artesanais em madeira com personalização frontal e atendimento ao vivo para casamentos, festas e eventos corporativos em Divinópolis e região." />
+  <link rel="canonical" href="https://festivou.com/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:url" content="https://festivou.com/" />
+  <meta property="og:title" content="Festivou Eventos | Carrinhos Gourmet Artesanais" />
+  <meta property="og:description" content="Brigadeiro, Fondue, Churros, Esquimó Paletas, Baleiro, Tropical, Açaí e Coffee Break servidos ao vivo no seu evento." />
+  <meta property="og:image" content="https://festivou.com/assets/fotos/hero-festivou-panoramico.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png" />
+
+  <!-- Exatamente 2 famílias de fonte: Cormorant Garamond + DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "Festivou Eventos",
+    "url": "https://festivou.com",
+    "logo": "https://festivou.com/assets/logos/logo-festivou-escuro.png",
+    "image": "https://festivou.com/assets/fotos/hero-festivou-panoramico.jpg",
+    "telephone": "+55-37-98412-8204",
+    "email": "festivoueventos@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Campos Gerais, nº 442, Bairro São José",
+      "addressLocality": "Divinópolis",
+      "addressRegion": "MG",
+      "postalCode": "35501-238",
+      "addressCountry": "BR"
+    },
+    "areaServed": "Divinópolis e região, Minas Gerais",
+    "sameAs": [
+      "https://www.instagram.com/festivou.eventos/"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header sem borda no topo; ganha fundo branco ao rolar -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Festivou Eventos">
+        <img src="assets/logos/logo-festivou-claro.png" alt="Festivou Eventos" class="logo-light" />
+        <img src="assets/logos/logo-festivou-escuro.png" alt="Festivou Eventos" class="logo-dark" />
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#estacoes">Estações</a></li>
+          <li><a href="#galeria">Eventos</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#orcamento">Contato</a></li>
+        </ul>
+        <a href="#orcamento" class="nav-cta">Solicitar orçamento</a>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div>
+      <div class="mobile-drawer-top">
+        <img src="assets/logos/logo-festivou-claro.png" alt="Festivou Eventos" style="height: 38px; width: auto;" />
+        <button type="button" class="nav-toggle" id="drawerClose" aria-label="Fechar menu" style="display: inline-flex; border-color: rgba(247,244,239,0.28); color: #F7F4EF;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-drawer-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#estacoes">Estações</a></li>
+        <li><a href="#galeria">Eventos</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#orcamento">Orçamento</a></li>
+      </ul>
+    </div>
+    <div>
+      <a href="#orcamento" class="btn-primary" style="width: 100%;">Montar meu orçamento</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HERO FULL-BLEED -->
+    <section id="inicio" class="hero">
+      <img src="assets/fotos/hero-festivou-panoramico.jpg" alt="Carrinho gourmet artesanal em madeira da Festivou Eventos ao entardecer com frutas, brownies e hortênsias brancas" class="hero-bg" />
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <h1>Carrinhos gourmet feitos na hora para encantar seus convidados.</h1>
+          <p class="hero-subtitle">
+            Estrutura artesanal em madeira, frente personalizada e atendimento ao vivo para casamentos, festas e marcas em Divinópolis e região.
+          </p>
+          <div class="hero-action">
+            <a href="#orcamento" class="btn-primary">Montar meu orçamento</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SOBRE & CARROSSEL REAL DO INSTAGRAM -->
+    <section id="sobre" class="section-pad about-section">
+      <div class="container">
+        <div class="about-header-row reveal">
+          <div class="about-copy">
+            <h2>O cantinho mais disputado da sua festa.</h2>
+            <p>
+              Sabe aquele momento em que todo convidado para, grava um vídeo e volta para repetir? Nosso carrinho chega personalizado com o tema do seu evento, ingredientes fresquinhos à vista e preparo feito na hora na frente de cada pessoa.
+            </p>
+            <p>
+              Em casamentos, aniversários, festas de 15 anos ou eventos na sua loja, você aproveita cada minuto com seus convidados enquanto nossa equipe cuida de tudo: estrutura completa, montagem e quatro horas de atendimento ao vivo.
+            </p>
+          </div>
+
+          <div class="carousel-controls">
+            <a href="https://www.instagram.com/festivou.eventos/" target="_blank" rel="noopener noreferrer" class="text-link">Ver mais em @festivou.eventos</a>
+            <div class="carousel-nav-group">
+              <button type="button" class="carousel-btn" id="carouselPrev" aria-label="Slide anterior">‹</button>
+              <button type="button" class="carousel-btn" id="carouselNext" aria-label="Próximo slide">›</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ig-carousel reveal" id="igCarousel" aria-label="Carrossel de momentos reais em eventos da Festivou">
+          <div class="ig-slide ig-slide--video">
+            <video src="assets/videos/ig-churros-evento.mp4" muted loop playsinline preload="metadata" aria-label="Vídeo real do carrinho de churros em evento"></video>
+            <button type="button" class="ig-sound-btn" aria-label="Ativar ou silenciar som" aria-pressed="false">Som</button>
+          </div>
+
+          <figure class="ig-slide ig-slide--photo" data-caption="Nossa equipe uniformizada pronta para atender seus convidados">
+            <img src="assets/fotos/sobre-nos-equipe.jpg" alt="Equipe Festivou Eventos uniformizada atrás do carrinho" loading="lazy" />
+          </figure>
+
+          <div class="ig-slide ig-slide--video">
+            <video src="assets/videos/ig-paleta-evento.mp4" muted loop playsinline preload="metadata" aria-label="Vídeo real de paleta gourmet com cobertura ao vivo"></video>
+            <button type="button" class="ig-sound-btn" aria-label="Ativar ou silenciar som" aria-pressed="false">Som</button>
+          </div>
+
+          <figure class="ig-slide ig-slide--photo" data-caption="Sorrisos e experiência personalizada ao ar livre">
+            <img src="assets/fotos/evento-live-sorriso.jpg" alt="Convidada feliz segurando copo personalizado Festivou Eventos" loading="lazy" />
+          </figure>
+
+          <div class="ig-slide ig-slide--video">
+            <video src="assets/videos/ig-paleta-preparo.mp4" muted loop playsinline preload="metadata" aria-label="Vídeo real montando paleta gourmet com toppings"></video>
+            <button type="button" class="ig-sound-btn" aria-label="Ativar ou silenciar som" aria-pressed="false">Som</button>
+          </div>
+
+          <figure class="ig-slide ig-slide--photo" data-caption="Carrinho personalizado com flores e cubas cristal">
+            <img src="assets/fotos/evento-luiza-barcelos-churros.jpg" alt="Carrinho artesanal Festivou personalizado em ação de marca" loading="lazy" />
+          </figure>
+
+          <div class="ig-slide ig-slide--video">
+            <video src="assets/videos/ig-convidado-festa.mp4" muted loop playsinline preload="metadata" aria-label="Vídeo real de convidado saboreando paleta na festa"></video>
+            <button type="button" class="ig-sound-btn" aria-label="Ativar ou silenciar som" aria-pressed="false">Som</button>
+          </div>
+
+          <figure class="ig-slide ig-slide--photo" data-caption="Atendimento presencial com energia e simpatia">
+            <img src="assets/fotos/evento-live-equipe.jpg" alt="Promotora Festivou Eventos apresentando opções do evento" loading="lazy" />
+          </figure>
+
+          <figure class="ig-slide ig-slide--photo" data-caption="Churros quentinhos e recheados na frente do convidado">
+            <img src="assets/fotos/evento-luiza-detalhe.jpg" alt="Detalhe de churros e topping preparados no carrinho Festivou" loading="lazy" />
+          </figure>
+
+          <figure class="ig-slide ig-slide--photo" data-caption="Frutas frescas e acabamento artesanal em madeira">
+            <img src="assets/fotos/carrinho-madeira-destaque.jpg" alt="Carrinho de madeira Festivou com frutas frescas e hortênsias brancas" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. PALCO INTERATIVO DE ESTAÇÕES (FUNDO ESCURO) -->
+    <section id="estacoes" class="section-pad stations-section">
+      <div class="container">
+        <div class="stations-head">
+          <div>
+            <h2>Escolha os sabores que vão para a pista.</h2>
+            <p>Explore cada estação do nosso cardápio e marque suas favoritas para incluir automaticamente no pedido de orçamento.</p>
+          </div>
+          <div class="stations-selection-bar">
+            <span id="selectionCounter">Nenhuma estação selecionada</span>
+            <a href="#orcamento" id="selectionJump" class="text-link" hidden>Finalizar seleção abaixo</a>
+          </div>
+        </div>
+
+        <div class="stations-workbench">
+          <!-- Lista de seleção de estações -->
+          <div class="station-tabs" role="tablist" aria-label="Estações Festivou Eventos">
+            <button type="button" class="station-tab-btn is-active" role="tab" aria-selected="true" data-tab="brigadeiro">Brigadeiro Gourmet</button>
+            <button type="button" class="station-tab-btn" role="tab" aria-selected="false" data-tab="fondue">Fondue de Chocolate</button>
+            <button type="button" class="station-tab-btn" role="tab" aria-selected="false" data-tab="churros">Churros</button>
+            <button type="button" class="station-tab-btn" role="tab" aria-selected="false" data-tab="esquimo">Esquimó Paletas</button>
+            <button type="button" class="station-tab-btn" role="tab" aria-selected="false" data-tab="baleiro">Baleiro</button>
+            <button type="button" class="station-tab-btn" role="tab" aria-selected="false" data-tab="tropical">Tropical</button>
+            <button type="button" class="station-tab-btn" role="tab" aria-selected="false" data-tab="acai">Açaí</button>
+            <button type="button" class="station-tab-btn" role="tab" aria-selected="false" data-tab="coffee">Coffee Break</button>
+          </div>
+
+          <!-- Painéis de detalhe (1 ativo por vez; todos indexáveis) -->
+          <div class="station-panels">
+            <!-- Brigadeiro Gourmet -->
+            <article class="station-stage" id="panel-brigadeiro" role="tabpanel" data-station="Brigadeiro Gourmet">
+              <div class="station-stage-media">
+                <img src="assets/fotos/estacao-brigadeiro.jpg" alt="Copinho e mini cone de brigadeiro gourmet servidos no carrinho Festivou Eventos" class="station-stage-photo" data-lightbox-caption="Brigadeiro Gourmet: servido em copinhos ou mini cones." />
+                <div class="station-thumbs">
+                  <button type="button" class="station-thumb is-active" data-src="assets/fotos/estacao-brigadeiro.jpg" aria-label="Foto 1 de Brigadeiro Gourmet"><img src="assets/fotos/estacao-brigadeiro.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-brigadeiro-2.jpg" aria-label="Foto 2 de Brigadeiro Gourmet"><img src="assets/fotos/estacao-brigadeiro-2.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-brigadeiro-3.jpg" aria-label="Foto 3 de Brigadeiro Gourmet"><img src="assets/fotos/estacao-brigadeiro-3.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-brigadeiro-4.jpg" aria-label="Foto 4 de Brigadeiro Gourmet"><img src="assets/fotos/estacao-brigadeiro-4.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-brigadeiro-5.jpg" aria-label="Foto 5 de Brigadeiro Gourmet"><img src="assets/fotos/estacao-brigadeiro-5.jpg" alt="" /></button>
+                </div>
+              </div>
+              <div class="station-stage-info">
+                <h3 class="station-stage-title">Brigadeiro Gourmet</h3>
+                <ul class="station-menu-list">
+                  <li><strong>2 opções de brigadeiro de colher</strong>Chocolate, Café, Ninho ou Morango.</li>
+                  <li><strong>Até 4 opções de toppings</strong>Coco, Ovomaltine, Granulado, Chocoball e Confete.</li>
+                  <li><strong>Bases de serviço</strong>Copinhos descartáveis e mini cones crocantes.</li>
+                </ul>
+                <div class="station-stage-actions">
+                  <button type="button" class="btn-primary stage-pick-btn" data-pick="Brigadeiro Gourmet" aria-pressed="false">Incluir no orçamento</button>
+                  <a href="#orcamento" class="text-link">Ir para o formulário</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Fondue de Chocolate -->
+            <article class="station-stage" id="panel-fondue" role="tabpanel" data-station="Fondue de Chocolate" hidden>
+              <div class="station-stage-media">
+                <img src="assets/fotos/estacao-fondue-1.jpg" alt="Fondue de chocolate com morangos, uvas, marshmallows e brownies" class="station-stage-photo" data-lightbox-caption="Fondue de Chocolate: calda quente servida na hora." />
+                <div class="station-thumbs">
+                  <button type="button" class="station-thumb is-active" data-src="assets/fotos/estacao-fondue-1.jpg" aria-label="Foto 1 de Fondue"><img src="assets/fotos/estacao-fondue-1.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-fondue-2.jpg" aria-label="Foto 2 de Fondue"><img src="assets/fotos/estacao-fondue-2.jpg" alt="" /></button>
+                </div>
+              </div>
+              <div class="station-stage-info">
+                <h3 class="station-stage-title">Fondue de Chocolate</h3>
+                <ul class="station-menu-list">
+                  <li><strong>Calda de chocolate quente</strong>Derretida na hora, com opções em chocolate preto ou branco.</li>
+                  <li><strong>4 opções de toppings</strong>Morangos frescos selecionados, uvas sem semente, marshmallows macios e brownies artesanais.</li>
+                  <li><strong>Bases de serviço</strong>Bandejas térmicas, colheres de sobremesa e mini espetinhos.</li>
+                </ul>
+                <div class="station-stage-actions">
+                  <button type="button" class="btn-primary stage-pick-btn" data-pick="Fondue de Chocolate" aria-pressed="false">Incluir no orçamento</button>
+                  <a href="#orcamento" class="text-link">Ir para o formulário</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Churros -->
+            <article class="station-stage" id="panel-churros" role="tabpanel" data-station="Churros (Tradicional / Espanhol)" hidden>
+              <div class="station-stage-media">
+                <img src="assets/fotos/estacao-churros-1.jpg" alt="Churros artesanal frito na hora com doce de leite" class="station-stage-photo" data-lightbox-caption="Churros: frito na hora e recheado ao vivo." />
+                <div class="station-thumbs">
+                  <button type="button" class="station-thumb is-active" data-src="assets/fotos/estacao-churros-1.jpg" aria-label="Foto 1 de Churros"><img src="assets/fotos/estacao-churros-1.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-churros-2.jpg" aria-label="Foto 2 de Churros"><img src="assets/fotos/estacao-churros-2.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/evento-luiza-barcelos-churros.jpg" aria-label="Foto 3 de Churros"><img src="assets/fotos/evento-luiza-barcelos-churros.jpg" alt="" /></button>
+                </div>
+              </div>
+              <div class="station-stage-info">
+                <h3 class="station-stage-title">Churros</h3>
+                <ul class="station-menu-list">
+                  <li><strong>Tradicional 10 cm</strong>Fritos na hora e finalizados com açúcar e canela, com 2 recheios (Doce de Leite e Chocolate) e 4 toppings entre Coco, Ovomaltine, Granulado, Chocoball, Confete e Castanha triturada.</li>
+                  <li><strong>Opção Churros Espanhol</strong>Três palitos crocantes servidos para mergulhar em Doce de Leite, Brigadeiro ou Goiabada.</li>
+                </ul>
+                <div class="station-stage-actions">
+                  <button type="button" class="btn-primary stage-pick-btn" data-pick="Churros (Tradicional / Espanhol)" aria-pressed="false">Incluir no orçamento</button>
+                  <a href="#orcamento" class="text-link">Ir para o formulário</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Esquimó Paletas -->
+            <article class="station-stage" id="panel-esquimo" role="tabpanel" data-station="Esquimó (Paletas Gourmet)" hidden>
+              <div class="station-stage-media">
+                <img src="assets/fotos/estacao-esquimo-1.jpg" alt="Paleta gourmet recebendo calda de chocolate ao vivo" class="station-stage-photo" data-lightbox-caption="Esquimó Paletas Gourmet: recheadas e finalizadas na hora." />
+                <div class="station-thumbs">
+                  <button type="button" class="station-thumb is-active" data-src="assets/fotos/estacao-esquimo-1.jpg" aria-label="Foto 1 de Paletas"><img src="assets/fotos/estacao-esquimo-1.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-esquimo-2.jpg" aria-label="Foto 2 de Paletas"><img src="assets/fotos/estacao-esquimo-2.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-esquimo-3.jpg" aria-label="Foto 3 de Paletas"><img src="assets/fotos/estacao-esquimo-3.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-esquimo-tamanhos.jpg" aria-label="Tamanhos P e G de Paletas"><img src="assets/fotos/estacao-esquimo-tamanhos.jpg" alt="" /></button>
+                </div>
+              </div>
+              <div class="station-stage-info">
+                <h3 class="station-stage-title">Esquimó Paletas</h3>
+                <ul class="station-menu-list">
+                  <li><strong>Paletas recheadas (tamanhos P e G)</strong>Oreo, Ninho trufado, Morango com ninho, Maracujá com ninho, Kinder Ovo, Ovomaltine, Prestígio e Brigadeiro.</li>
+                  <li><strong>Coberturas e toppings</strong>Creme de Ninho e Nutella, mais 4 opções entre Coco, Ovomaltine, Granulado, Chocoball e Confete.</li>
+                </ul>
+                <div class="station-stage-actions">
+                  <button type="button" class="btn-primary stage-pick-btn" data-pick="Esquimó (Paletas Gourmet)" aria-pressed="false">Incluir no orçamento</button>
+                  <a href="#orcamento" class="text-link">Ir para o formulário</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Baleiro -->
+            <article class="station-stage" id="panel-baleiro" role="tabpanel" data-station="Baleiro" hidden>
+              <div class="station-stage-media">
+                <img src="assets/fotos/estacao-baleiro-1.jpg" alt="Guloseimas coloridas em cubas acrílicas do carrinho Baleiro" class="station-stage-photo" data-lightbox-caption="Estação Baleiro: 6 guloseimas variadas e caldas especiais." />
+                <div class="station-thumbs">
+                  <button type="button" class="station-thumb is-active" data-src="assets/fotos/estacao-baleiro-1.jpg" aria-label="Foto 1 de Baleiro"><img src="assets/fotos/estacao-baleiro-1.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-baleiro-2.jpg" aria-label="Foto 2 de Baleiro"><img src="assets/fotos/estacao-baleiro-2.jpg" alt="" /></button>
+                </div>
+              </div>
+              <div class="station-stage-info">
+                <h3 class="station-stage-title">Baleiro</h3>
+                <ul class="station-menu-list">
+                  <li><strong>Itens servidos</strong>6 opções de guloseimas variadas dispostas em acrílico cristal.</li>
+                  <li><strong>Coberturas especiais</strong>Calda Fini Beijos e Calda Fini Dentaduras com copinhos personalizáveis para o tema da festa.</li>
+                </ul>
+                <div class="station-stage-actions">
+                  <button type="button" class="btn-primary stage-pick-btn" data-pick="Baleiro" aria-pressed="false">Incluir no orçamento</button>
+                  <a href="#orcamento" class="text-link">Ir para o formulário</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Tropical -->
+            <article class="station-stage" id="panel-tropical" role="tabpanel" data-station="Tropical" hidden>
+              <div class="station-stage-media">
+                <img src="assets/fotos/estacao-tropical-salada.jpg" alt="Cubas de acrílico repletas de frutas frescas picadas e granola no carrinho da Festivou Eventos" class="station-stage-photo" data-lightbox-caption="Estação Tropical: salada de frutas frescas montada na hora." />
+                <div class="station-thumbs">
+                  <button type="button" class="station-thumb is-active" data-src="assets/fotos/estacao-tropical-salada.jpg" aria-label="Salada de frutas nas cubas do carrinho"><img src="assets/fotos/estacao-tropical-salada.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/evento-live-tropical-areia.jpg" aria-label="Copo de salada de frutas com granola"><img src="assets/fotos/evento-live-tropical-areia.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-tropical-1.jpg" aria-label="Carrinho completo com frutas frescas"><img src="assets/fotos/estacao-tropical-1.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-tropical-2.jpg" aria-label="Água de coco na champanheira"><img src="assets/fotos/estacao-tropical-2.jpg" alt="" /></button>
+                </div>
+              </div>
+              <div class="station-stage-info">
+                <h3 class="station-stage-title">Tropical</h3>
+                <ul class="station-menu-list">
+                  <li><strong>5 opções de frutas frescas</strong>Morango, Mirtilo, Abacaxi, Uvas verdes e roxas, e Banana.</li>
+                  <li><strong>Toppings e opcional</strong>Leite condensado, granola e mel, com opção de água de coco personalizada na champanheira para cada convidado.</li>
+                </ul>
+                <div class="station-stage-actions">
+                  <button type="button" class="btn-primary stage-pick-btn" data-pick="Tropical" aria-pressed="false">Incluir no orçamento</button>
+                  <a href="#orcamento" class="text-link">Ir para o formulário</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Açaí -->
+            <article class="station-stage" id="panel-acai" role="tabpanel" data-station="Açaí" hidden>
+              <div class="station-stage-media">
+                <img src="assets/fotos/estacao-acai-1.jpg" alt="Copo de açaí cremoso montado na hora no carrinho Festivou" class="station-stage-photo" data-lightbox-caption="Estação Açaí: cremoso e montado ao vivo para cada convidado." />
+                <div class="station-thumbs">
+                  <button type="button" class="station-thumb is-active" data-src="assets/fotos/estacao-acai-1.jpg" aria-label="Foto 1 de Açaí"><img src="assets/fotos/estacao-acai-1.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-acai-2.jpg" aria-label="Foto 2 de Açaí"><img src="assets/fotos/estacao-acai-2.jpg" alt="" /></button>
+                  <button type="button" class="station-thumb" data-src="assets/fotos/estacao-acai-3.jpg" aria-label="Foto 3 de Açaí"><img src="assets/fotos/estacao-acai-3.jpg" alt="" /></button>
+                </div>
+              </div>
+              <div class="station-stage-info">
+                <h3 class="station-stage-title">Açaí</h3>
+                <ul class="station-menu-list">
+                  <li><strong>Base cremosa</strong>Açaí cremoso servido na temperatura ideal em copinhos personalizados.</li>
+                  <li><strong>Toppings e frutas</strong>Leite condensado, granola e leite em pó, acompanhados de morango e banana frescos.</li>
+                </ul>
+                <div class="station-stage-actions">
+                  <button type="button" class="btn-primary stage-pick-btn" data-pick="Açaí" aria-pressed="false">Incluir no orçamento</button>
+                  <a href="#orcamento" class="text-link">Ir para o formulário</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Coffee Break -->
+            <article class="station-stage" id="panel-coffee" role="tabpanel" data-station="Coffee Break" hidden>
+              <div class="station-stage-media">
+                <img src="assets/fotos/estacao-coffee-break.jpg" alt="Carrinho Coffee Break com chocolate quente, pão de queijo, brownies e biscoito Calypso" class="station-stage-photo" data-lightbox-caption="Estação Coffee Break: chocolate quente, pão de queijo, brownies e Calypso." />
+              </div>
+              <div class="station-stage-info">
+                <h3 class="station-stage-title">Coffee Break</h3>
+                <ul class="station-menu-list">
+                  <li><strong>Bebida aconchegante</strong>Chocolate quente cremoso servido com elegância para recepções, manhãs corporativas e casamentos.</li>
+                  <li><strong>Acompanhamentos selecionados</strong>Pão de queijo quentinho, brownies artesanais cortados em cubos e biscoito Calypso.</li>
+                </ul>
+                <div class="station-stage-actions">
+                  <button type="button" class="btn-primary stage-pick-btn" data-pick="Coffee Break" aria-pressed="false">Incluir no orçamento</button>
+                  <a href="#orcamento" class="text-link">Ir para o formulário</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GALERIA EDITORIAL DE EVENTOS -->
+    <section id="galeria" class="section-pad gallery-section">
+      <div class="container">
+        <div class="gallery-head">
+          <div>
+            <h2>De casamentos intimistas a ativações de marca.</h2>
+            <p>Registros reais de carrinhos personalizados em festas sociais e ações em loja. Clique em qualquer foto para ampliar.</p>
+          </div>
+        </div>
+
+        <div class="editorial-gallery">
+          <figure class="gallery-figure reveal">
+            <img src="assets/fotos/evento-luiza-barcelos-churros.jpg" alt="Carrinho de churros personalizado para a marca Luiza Barcelos" loading="lazy" />
+            <figcaption>Luiza Barcelos: carrinho de churros personalizado</figcaption>
+          </figure>
+          <figure class="gallery-figure reveal">
+            <img src="assets/fotos/evento-live-agua-coco.jpg" alt="Água de coco personalizada para evento LIVE! Divinópolis" loading="lazy" />
+            <figcaption>LIVE! Divinópolis: copo tropical e água de coco</figcaption>
+          </figure>
+          <figure class="gallery-figure reveal">
+            <img src="assets/fotos/estacao-fondue-2.jpg" alt="Carrinho de Fondue personalizado para festa de 15 anos" loading="lazy" />
+            <figcaption>Festa de 15 anos: estação Fondue de Chocolate</figcaption>
+          </figure>
+          <figure class="gallery-figure reveal">
+            <img src="assets/fotos/estacao-acai-3.jpg" alt="Carrinho de Açaí personalizado para evento corporativo Conecta" loading="lazy" />
+            <figcaption>Conecta: ativação corporativa com açaí cremoso</figcaption>
+          </figure>
+          <figure class="gallery-figure reveal">
+            <img src="assets/fotos/estacao-esquimo-2.jpg" alt="Display Monte sua Paleta na estação Esquimó" loading="lazy" />
+            <figcaption>Esquimó: menu interativo de paletas gourmet</figcaption>
+          </figure>
+          <figure class="gallery-figure reveal">
+            <img src="assets/fotos/estacao-tropical-2.jpg" alt="Champanheira com águas de coco personalizadas Smart Construtora" loading="lazy" />
+            <figcaption>Smart Construtora: champanheira tropical</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COMO FUNCIONA (PEDRA QUENTE #F4EFE8) -->
+    <section id="como-funciona" class="section-pad process-section">
+      <div class="container">
+        <h2>Nós cuidamos de toda a estrutura do início ao fim.</h2>
+
+        <div class="process-grid">
+          <div class="process-col reveal">
+            <h3>Estrutura e arte personalizada</h3>
+            <p>
+              Levamos o carrinho artesanal em madeira completo com utensílios, descartáveis e painel frontal exclusivo criado no tema da sua festa ou identidade da sua marca.
+            </p>
+          </div>
+          <div class="process-col reveal">
+            <h3>Quatro horas de serviço ao vivo</h3>
+            <p>
+              Nossa equipe uniformizada chega antes para organizar tudo, monta cada porção na hora para os convidados e cuida da desmontagem ao final. Frete incluso em Divinópolis e sob consulta na região.
+            </p>
+          </div>
+          <div class="process-col reveal">
+            <h3>Orçamento sob medida e reserva</h3>
+            <p>
+              Cada proposta varia conforme estação, número de convidados, personalização e local. A data é reservada com 30% no fechamento e o restante até 7 dias antes via Pix, transferência, dinheiro ou cartão.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SOLICITAÇÃO DE ORÇAMENTO & CONTATOS -->
+    <section id="orcamento" class="section-pad quote-section">
+      <div class="container">
+        <div class="quote-layout">
+          <div class="quote-intro reveal">
+            <h2>Peça uma proposta sob medida para a sua data.</h2>
+            <p>
+              Conte os detalhes do evento ao lado para receber um orçamento personalizado diretamente no seu e-mail e WhatsApp.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span>WhatsApp direto</span>
+                <a href="https://wa.me/5537984128204" target="_blank" rel="noopener noreferrer">(37) 98412-8204</a>
+              </li>
+              <li>
+                <span>Instagram</span>
+                <a href="https://www.instagram.com/festivou.eventos/" target="_blank" rel="noopener noreferrer">@festivou.eventos</a>
+              </li>
+              <li>
+                <span>E-mail comercial</span>
+                <a href="mailto:festivoueventos@gmail.com">festivoueventos@gmail.com</a>
+              </li>
+              <li>
+                <span>Localização</span>
+                <strong>Divinópolis e região, MG</strong>
+              </li>
+            </ul>
+          </div>
+
+          <div class="quote-form-surface reveal">
+            <form id="quoteForm" novalidate>
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display: none;" aria-hidden="true" />
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="qName">Seu nome *</label>
+                  <input id="qName" name="Nome" type="text" placeholder="Ex.: Ana Paula Silva" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="qPhone">WhatsApp *</label>
+                  <input id="qPhone" name="WhatsApp" type="tel" placeholder="(37) 99999-9999" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="qEmail">Seu e-mail *</label>
+                  <input id="qEmail" name="Email" type="email" placeholder="voce@email.com" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="qEventType">Tipo de evento *</label>
+                  <select id="qEventType" name="Evento" required>
+                    <option value="">Selecione...</option>
+                    <option value="Casamento">Casamento</option>
+                    <option value="Aniversário / 15 Anos">Aniversário / 15 Anos</option>
+                    <option value="Evento Corporativo / Ativação">Evento Corporativo / Ativação</option>
+                    <option value="Inauguração / Ação em Loja">Inauguração / Ação em Loja</option>
+                    <option value="Confraternização / Outro">Confraternização / Outro</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="qDate">Data prevista *</label>
+                  <input id="qDate" name="Data" type="date" required />
+                </div>
+
+                <div class="form-field">
+                  <label for="qGuests">Estimativa de convidados *</label>
+                  <input id="qGuests" name="Convidados" type="number" min="10" placeholder="Ex.: 120" required />
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="qCity">Cidade e local do evento *</label>
+                  <input id="qCity" name="Cidade" type="text" placeholder="Ex.: Divinópolis, MG" required />
+                </div>
+
+                <div class="form-field form-field--full">
+                  <span class="form-group-label">Estações de interesse</span>
+                  <div class="station-checks" role="group" aria-label="Estações de interesse">
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Brigadeiro Gourmet" /><span>Brigadeiro Gourmet</span></label>
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Fondue de Chocolate" /><span>Fondue de Chocolate</span></label>
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Churros (Tradicional / Espanhol)" /><span>Churros</span></label>
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Esquimó (Paletas Gourmet)" /><span>Esquimó Paletas</span></label>
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Baleiro" /><span>Baleiro</span></label>
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Tropical" /><span>Tropical</span></label>
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Açaí" /><span>Açaí</span></label>
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Coffee Break" /><span>Coffee Break</span></label>
+                    <label class="station-check"><input type="checkbox" name="Estacoes[]" value="Quero recomendação da equipe" /><span>Quero recomendação</span></label>
+                  </div>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="qNotes">Observações, horário ou tema para personalização</label>
+                  <textarea id="qNotes" name="Observacoes" rows="3" placeholder="Conte se já tem tema para o painel frontal do carrinho, horário previsto ou alguma preferência especial..."></textarea>
+                </div>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" id="quoteSubmitBtn" class="btn-primary">Enviar pedido de orçamento</button>
+                <button type="button" id="quoteWaOnlyBtn" class="text-link">Ou chamar direto no WhatsApp com estes dados</button>
+              </div>
+            </form>
+
+            <div id="quoteFeedback" class="form-feedback" hidden aria-live="polite">
+              <h3 id="feedbackTitle">Solicitação enviada!</h3>
+              <p id="feedbackText"></p>
+              <div class="form-feedback-links">
+                <a id="feedbackWaLink" href="https://wa.me/5537984128204" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                  Abrir resumo no WhatsApp
+                </a>
+                <a id="feedbackMailLink" href="mailto:festivoueventos@gmail.com" class="text-link" hidden>
+                  Enviar também pelo aplicativo de e-mail
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER ESCURO -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <img src="assets/logos/logo-festivou-claro.png" alt="Festivou Eventos" class="footer-logo" />
+          <p>
+            Carrinhos gourmet artesanais para festas sociais e eventos corporativos em Divinópolis e região.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Navegação</div>
+          <ul class="footer-links">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#estacoes">Estações Gourmet</a></li>
+            <li><a href="#galeria">Eventos reais</a></li>
+            <li><a href="#como-funciona">Como funciona</a></li>
+            <li><a href="#orcamento">Solicitar orçamento</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Contatos</div>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/5537984128204" target="_blank" rel="noopener noreferrer">WhatsApp: (37) 98412-8204</a></li>
+            <li><a href="https://www.instagram.com/festivou.eventos/" target="_blank" rel="noopener noreferrer">Instagram: @festivou.eventos</a></li>
+            <li><a href="mailto:festivoueventos@gmail.com">festivoueventos@gmail.com</a></li>
+            <li>Rua Campos Gerais, 442, São José, Divinópolis, MG</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Festivou Eventos. CNPJ 68.013.640/0001-70.</span>
+        <span>festivou.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Visualização ampliada de imagem">
+    <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Fechar imagem">✕</button>
+    <button type="button" id="lightboxPrev" class="lightbox-nav lightbox-prev" aria-label="Imagem anterior">‹</button>
+    <div class="lightbox-dialog">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+    <button type="button" id="lightboxNext" class="lightbox-nav lightbox-next" aria-label="Próxima imagem">›</button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

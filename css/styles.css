@@ -636,10 +636,25 @@ h3 {
 .station-thumbs {
   display: flex;
   gap: 0.55rem;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 0.4rem;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(247, 244, 239, 0.25) transparent;
+}
+
+.station-thumbs::-webkit-scrollbar {
+  height: 5px;
+}
+
+.station-thumbs::-webkit-scrollbar-thumb {
+  background: rgba(247, 244, 239, 0.25);
+  border-radius: 9999px;
 }
 
 .station-thumb {
+  flex: 0 0 60px;
   width: 60px;
   height: 60px;
   padding: 0;

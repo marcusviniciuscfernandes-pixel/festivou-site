@@ -130,6 +130,7 @@
         mainImg.src = src;
       }
       thumbs.forEach((t, idx) => t.classList.toggle('is-active', idx === safeIndex));
+      targetThumb.scrollIntoView({ behavior: 'smooth', inline: 'nearest', block: 'nearest' });
     };
 
     thumbs.forEach((thumb, idx) => {
@@ -285,7 +286,7 @@
       if (thumbs.length > 0) {
         const items = thumbs.map((t) => ({
           src: t.dataset.src || '',
-          caption: `${stationName}: Festivou Eventos`,
+          caption: t.getAttribute('aria-label') || `${stationName}: Festivou Eventos`,
         }));
         const activeIdx = Math.max(0, thumbs.findIndex((t) => t.classList.contains('is-active')));
         openLightbox(items, activeIdx);

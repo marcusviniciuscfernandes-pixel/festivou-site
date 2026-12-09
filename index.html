@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
+  <script>
+    if (location.protocol === 'http:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) {
+      location.replace('https://' + location.host + location.pathname + location.search + location.hash);
+    }
+  </script>
   <meta name="google-site-verification" content="qXUipqZ1SBJoiD2RsyQIVzyUAO3nEfsrDP0GluMrEQ4" />
   <title>Festivou Eventos | Carrinhos Gourmet em Divinópolis e Região</title>
   <meta name="description" content="Carrinhos gourmet artesanais em madeira com personalização frontal e atendimento ao vivo para casamentos, festas e eventos corporativos em Divinópolis e região." />
@@ -13,7 +19,7 @@
   <meta property="og:url" content="https://festivou.com/" />
   <meta property="og:title" content="Festivou Eventos | Carrinhos Gourmet Artesanais" />
   <meta property="og:description" content="Brigadeiro, Fondue, Churros, Esquimó Paletas, Baleiro, Tropical, Açaí e Coffee Break servidos ao vivo no seu evento." />
-  <meta property="og:image" content="https://festivou.com/assets/fotos/hero-festivou-panoramico.jpg" />
+  <meta property="og:image" content="https://festivou.com/assets/fotos/hero-festivou-panoramico.jpg?v=2" />
 
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/logos/favicon-48x48.png" />
@@ -36,7 +42,7 @@
     "name": "Festivou Eventos",
     "url": "https://festivou.com",
     "logo": "https://festivou.com/assets/logos/logo-festivou-escuro.png",
-    "image": "https://festivou.com/assets/fotos/hero-festivou-panoramico.jpg",
+    "image": "https://festivou.com/assets/fotos/hero-festivou-panoramico.jpg?v=2",
     "telephone": "+55-37-98412-8204",
     "email": "festivoueventos@gmail.com",
     "address": {
@@ -113,7 +119,10 @@
   <main>
     <!-- 1. HERO FULL-BLEED -->
     <section id="inicio" class="hero">
-      <img src="assets/fotos/hero-festivou-panoramico.jpg" alt="Carrinho gourmet artesanal em madeira da Festivou Eventos ao entardecer com frutas, brownies e hortênsias brancas" class="hero-bg" />
+      <picture>
+        <source srcset="assets/fotos/hero-festivou-panoramico.webp?v=2" type="image/webp" />
+        <img src="assets/fotos/hero-festivou-panoramico.jpg?v=2" alt="Carrinho gourmet artesanal em madeira da Festivou Eventos ao entardecer com frutas, brownies e hortênsias brancas" class="hero-bg" width="2560" height="1440" fetchpriority="high" decoding="async" />
+      </picture>
       <div class="hero-scrim" aria-hidden="true"></div>
 
       <div class="container">
